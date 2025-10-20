@@ -1,0 +1,36 @@
+{
+  "Polymorphism Showcase API - Exemplos de Uso": {
+    "base_url": "http://localhost:3000",
+    "documentation": "http://localhost:3000/api/v1",
+    "examples": {
+      "1. Ver estatísticas polimórficas": "GET /api/v1/notifications/polymorphic_stats",
+      "2. Demo completo de pedidos": "GET /api/v1/orders/polymorphic_demo",
+      "3. Demo completo de mensagens": "GET /api/v1/messages/polymorphic_demo",
+      "4. Demo completo de alertas": "GET /api/v1/system_alerts/polymorphic_demo",
+      "5. Ver notificações de um usuário": "GET /api/v1/users/1/notifications",
+      "6. Criar novo pedido": "POST /api/v1/users/2/orders",
+      "7. Atualizar status do pedido": "PUT /api/v1/orders/1",
+      "8. Ver alertas críticos": "GET /api/v1/system_alerts/critical"
+    },
+    "sample_users": [
+      {
+        "id": 1,
+        "name": "Ana Silva",
+        "email": "ana@exemplo.com",
+        "role": "admin"
+      },
+      {
+        "id": 2,
+        "name": "Bruno Santos",
+        "email": "bruno@exemplo.com",
+        "role": "user"
+      },
+      {
+        "id": 3,
+        "name": "Carla Oliveira",
+        "email": "carla@exemplo.com",
+        "role": "user"
+      }
+    ]
+  }
+}
